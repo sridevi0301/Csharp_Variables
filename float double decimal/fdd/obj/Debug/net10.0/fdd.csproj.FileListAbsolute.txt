@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\bin\Debug\net10.0\fdd.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\bin\Debug\net10.0\fdd.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\bin\Debug\net10.0\fdd.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\bin\Debug\net10.0\fdd.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\bin\Debug\net10.0\fdd.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\obj\Debug\net10.0\fdd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\obj\Debug\net10.0\fdd.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\obj\Debug\net10.0\fdd.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\obj\Debug\net10.0\fdd.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\obj\Debug\net10.0\fdd.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\obj\Debug\net10.0\refint\fdd.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\obj\Debug\net10.0\fdd.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\obj\Debug\net10.0\fdd.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\fdd\obj\Debug\net10.0\ref\fdd.dll
